@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bg5gf5uv1hsii"]
+
+[ext_resource type="Script" uid="uid://h0vantfpmr8x" path="res://npc.gd" id="1_nncjh"]
+[ext_resource type="Texture2D" uid="uid://v3lq4l2rdogf" path="res://assets/others/characters/toad.png" id="2_nncjh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_14fkr"]
+atlas = ExtResource("2_nncjh")
+region = Rect2(0, 0, 32, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ipf5q"]
+atlas = ExtResource("2_nncjh")
+region = Rect2(32, 0, 32, 28)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ipf5q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_14fkr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ipf5q")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eq4v1"]
+radius = 15.563491
+
+[node name="Toad" type="Area2D" unique_id=1986607334]
+scale = Vector2(1.5, 1.5)
+script = ExtResource("1_nncjh")
+lines = Array[String](["Toad: Mom? Ha! Do I look like your mother?", "Toad: Look at my belly. It's brown and bumpy, not white!"])
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=842163118]
+sprite_frames = SubResource("SpriteFrames_ipf5q")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=182735401]
+shape = SubResource("CircleShape2D_eq4v1")

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b2kp10kd7xijk"]
+
+[ext_resource type="Script" uid="uid://h0vantfpmr8x" path="res://npc.gd" id="1_xphwp"]
+[ext_resource type="Texture2D" uid="uid://b16bw1bliypxb" path="res://assets/characters/goldfish_red.png" id="2_xphwp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eq4v1"]
+radius = 24.0
+
+[node name="Goldfish" type="Area2D" unique_id=1986607334]
+script = ExtResource("1_xphwp")
+lines = Array[String](["Goldfish: Ohh... I'm so hungry...", "Goldfish: Little tadpole, could you bring me 5 bits of food?", "Goldfish: Then I'll tell you something about your mother."])
+lines_after = Array[String](["Goldfish: Yum! Thank you, little one!", "Goldfish: Your mother? I remember she had a WHITE BELLY.", "Goldfish: The rapids ahead are strong. You'll need strong legs!"])
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=604788342]
+texture = ExtResource("2_xphwp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=182735401]
+shape = SubResource("CircleShape2D_eq4v1")

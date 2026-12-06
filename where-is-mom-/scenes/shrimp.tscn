@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dpis276vsvcm7"]
+
+[ext_resource type="Script" uid="uid://h0vantfpmr8x" path="res://npc.gd" id="1_qf00f"]
+[ext_resource type="Texture2D" uid="uid://d0itdmdkfetht" path="res://assets/characters/shrimp.png" id="2_pj8dx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eq4v1"]
+radius = 24.0
+
+[node name="Shrimp" type="Area2D" unique_id=1986607334]
+script = ExtResource("1_qf00f")
+lines = Array[String](["Grandpa Shrimp: Oh! A little tadpole, all alone?", "Grandpa Shrimp: Looking for your mother? I saw her swim by this morning.", "Grandpa Shrimp: Remember this, little one. your mother has BIG EYES.", "Grandpa Shrimp: Follow the stream. And mind the thorns!"])
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=604788342]
+texture = ExtResource("2_pj8dx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=182735401]
+shape = SubResource("CircleShape2D_eq4v1")

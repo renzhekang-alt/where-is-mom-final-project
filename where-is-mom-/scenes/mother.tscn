@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://cxr8ts0f8qltm"]
+
+[ext_resource type="Script" uid="uid://h0vantfpmr8x" path="res://npc.gd" id="1_t7ftk"]
+[ext_resource type="Texture2D" uid="uid://c0nbysvroec0e" path="res://assets/others/characters/frog_mother.png" id="2_t7ftk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_joi0l"]
+atlas = ExtResource("2_t7ftk")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kbrus"]
+atlas = ExtResource("2_t7ftk")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kbrus"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_joi0l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kbrus")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eq4v1"]
+radius = 32.38827
+
+[node name="Mother" type="Area2D" unique_id=1986607334]
+scale = Vector2(2, 2)
+script = ExtResource("1_t7ftk")
+lines = Array[String](["Mother Frog: Big eyes... a white belly... four legs...rabs are fast, but you were faster.", "Mother Frog: My little baby! You found me!", "Mother Frog: Look at you. You're a frog now!"])
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=842163118]
+scale = Vector2(1.5, 1.5)
+sprite_frames = SubResource("SpriteFrames_kbrus")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=182735401]
+position = Vector2(2, 0.5)
+shape = SubResource("CircleShape2D_eq4v1")

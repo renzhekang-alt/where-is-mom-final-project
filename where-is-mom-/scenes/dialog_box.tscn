@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://cg1m807x4kr87"]
+
+[ext_resource type="Script" uid="uid://cwr1ercte4n82" path="res://dialog_box.gd" id="1_tihiy"]
+[ext_resource type="Texture2D" uid="uid://cyo2u6qchim8j" path="res://assets/others/ui/ui_panel.png" id="2_df88m"]
+
+[node name="DialogBox" type="CanvasLayer" unique_id=307372139]
+script = ExtResource("1_tihiy")
+
+[node name="Panel" type="NinePatchRect" parent="." unique_id=760120358]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = -200.0
+offset_right = -40.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+offset_transform_enabled = true
+texture = ExtResource("2_df88m")
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4
+
+[node name="Text" type="Label" parent="Panel" unique_id=205350683]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 20.0
+offset_right = -24.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0.44705883, 1)
+theme_override_font_sizes/font_size = 28
+text = "Hello!"
+autowrap_mode = 2
+
+[node name="Hint" type="Label" parent="Panel" unique_id=964325081]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -121.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 18
+text = "Tap to continue"

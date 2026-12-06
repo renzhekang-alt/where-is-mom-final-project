@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dlc4qee4mjwr"]
+
+[ext_resource type="Script" uid="uid://bhi6yvd2wj67y" path="res://hud.gd" id="1_oo0fn"]
+[ext_resource type="Texture2D" uid="uid://jgq5ampt1rd7" path="res://assets/others/items/heart.png" id="2_5ysmq"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1062877716]
+script = ExtResource("1_oo0fn")
+
+[node name="Hearts" type="HBoxContainer" parent="." unique_id=1502197888]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 56.0
+offset_bottom = 56.0
+theme_override_constants/separation = 8
+
+[node name="Heart1" type="TextureRect" parent="Hearts" unique_id=1850821320]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+texture = ExtResource("2_5ysmq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heart2" type="TextureRect" parent="Hearts" unique_id=740983387]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+texture = ExtResource("2_5ysmq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heart3" type="TextureRect" parent="Hearts" unique_id=1355252313]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+texture = ExtResource("2_5ysmq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="FoodLabel" type="Label" parent="." unique_id=1100936003]
+visible = false
+offset_left = 16.0
+offset_top = 80.0
+offset_right = 56.0
+offset_bottom = 103.0
+theme_override_font_sizes/font_size = 24
+text = "Food: 0/5"

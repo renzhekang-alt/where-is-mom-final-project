@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bmrpuumsn84f0"]
+
+[ext_resource type="Script" uid="uid://bm044gbvfft2k" path="res://hazard.gd" id="1_y31k6"]
+[ext_resource type="Texture2D" uid="uid://k8028cjpd80a" path="res://assets/others/hazards/chestnut.png" id="2_q775n"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eq4v1"]
+radius = 5.0
+
+[node name="Chestnut" type="Area2D" unique_id=187263002]
+script = ExtResource("1_y31k6")
+spin_speed = 2.0
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=804924022]
+texture = ExtResource("2_q775n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=342265952]
+shape = SubResource("CircleShape2D_eq4v1")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

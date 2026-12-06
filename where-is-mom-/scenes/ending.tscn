@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://b5gwrs6nh6236"]
+
+[ext_resource type="Script" uid="uid://dtrnipxuheipr" path="res://ending.gd" id="1_fyrdv"]
+[ext_resource type="Texture2D" uid="uid://cm56431guphwr" path="res://assets/others/ui/ending.png" id="2_2x1jc"]
+
+[node name="Ending" type="Control" unique_id=1535440143]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fyrdv")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2101811860]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.24705882, 0.6, 1, 1)
+
+[node name="Picture" type="TextureRect" parent="." unique_id=706427432]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -86.0
+offset_top = -32.0
+offset_right = 98.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_2x1jc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Title" type="Label" parent="." unique_id=1052209681]
+layout_mode = 0
+offset_left = 437.0
+offset_top = 15.0
+offset_right = 820.0
+offset_bottom = 82.0
+theme_override_font_sizes/font_size = 48
+text = "You found Mom!"
+
+[node name="PlayAgain" type="Button" parent="." unique_id=239794207]
+layout_mode = 0
+offset_left = 1031.0
+offset_top = 424.0
+offset_right = 1176.0
+offset_bottom = 471.0
+theme_override_font_sizes/font_size = 28
+text = "Play again"

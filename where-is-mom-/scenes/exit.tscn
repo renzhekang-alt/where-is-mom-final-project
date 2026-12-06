@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dn38vfdnak4n"]
+
+[ext_resource type="Script" uid="uid://cir6eljcp0ql3" path="res://exit.gd" id="1_uyw7u"]
+[ext_resource type="Texture2D" uid="uid://kfgm5gufu87q" path="res://assets/items/exit_arrow.png" id="2_l5n14"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eq4v1"]
+
+[node name="Exit" type="Area2D" unique_id=1847599755]
+script = ExtResource("1_uyw7u")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=803993362]
+texture = ExtResource("2_l5n14")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=616505537]
+shape = SubResource("CircleShape2D_eq4v1")

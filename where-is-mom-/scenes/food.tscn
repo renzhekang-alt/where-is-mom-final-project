@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cngr1e3weo0rl"]
+
+[ext_resource type="Script" uid="uid://cq88r1eq355ki" path="res://food.gd" id="1_af40f"]
+[ext_resource type="Texture2D" uid="uid://blsfkiviy63yy" path="res://assets/others/items/food.png" id="2_370ap"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eq4v1"]
+radius = 5.0
+
+[node name="Food" type="Area2D" unique_id=397461363]
+script = ExtResource("1_af40f")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1302922390]
+texture = ExtResource("2_370ap")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=192935202]
+shape = SubResource("CircleShape2D_eq4v1")

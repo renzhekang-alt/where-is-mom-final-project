@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dos3sbi8y02fs"]
+
+[ext_resource type="Script" uid="uid://h0vantfpmr8x" path="res://npc.gd" id="1_0pyoh"]
+[ext_resource type="Texture2D" uid="uid://3eurng3laaff" path="res://assets/others/characters/newt.png" id="2_0pyoh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_814jt"]
+atlas = ExtResource("2_0pyoh")
+region = Rect2(0, 0, 40, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oa1el"]
+atlas = ExtResource("2_0pyoh")
+region = Rect2(40, 0, 40, 20)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oa1el"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_814jt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oa1el")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eq4v1"]
+radius = 15.563491
+
+[node name="Newt" type="Area2D" unique_id=1986607334]
+scale = Vector2(1.5, 1.5)
+script = ExtResource("1_0pyoh")
+lines = Array[String](["Newt: Sorry, little one. I do have four legs...", "Newt: ...but look at my tiny eyes. Your mother has BIG eyes!"])
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=842163118]
+sprite_frames = SubResource("SpriteFrames_oa1el")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=182735401]
+shape = SubResource("CircleShape2D_eq4v1")

@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://7ligfxfxmu3"]
+
+[ext_resource type="Script" uid="uid://h0vantfpmr8x" path="res://npc.gd" id="1_1l2iw"]
+[ext_resource type="Texture2D" uid="uid://bdlnndv3vt5su" path="res://assets/characters/turtle_idle.png" id="2_1l2iw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hbk6c"]
+atlas = ExtResource("2_1l2iw")
+region = Rect2(0, 0, 18, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7kcg0"]
+atlas = ExtResource("2_1l2iw")
+region = Rect2(18, 0, 18, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xrtyu"]
+atlas = ExtResource("2_1l2iw")
+region = Rect2(36, 0, 18, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f2r5w"]
+atlas = ExtResource("2_1l2iw")
+region = Rect2(54, 0, 18, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4lu78"]
+atlas = ExtResource("2_1l2iw")
+region = Rect2(72, 0, 18, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bc3fs"]
+atlas = ExtResource("2_1l2iw")
+region = Rect2(90, 0, 18, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_eq4v1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hbk6c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7kcg0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xrtyu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f2r5w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4lu78")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bc3fs")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eq4v1"]
+radius = 12.369317
+
+[node name="Turtle" type="Area2D" unique_id=1986607334]
+scale = Vector2(2, 2)
+script = ExtResource("1_1l2iw")
+lines = Array[String](["Turtle: Phew! Those crabs are fast, but you were faster.", "Turtle: Your mother? Oh yes, I know her well.", "Turtle: She has FOUR LEGS. Big, strong legs for jumping!"])
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=842163118]
+sprite_frames = SubResource("SpriteFrames_eq4v1")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=182735401]
+shape = SubResource("CircleShape2D_eq4v1")
